@@ -1,22 +1,53 @@
 # Hi, I'm Ashna Usmani 👋
 
-🎓 BSc IT Student  
-🐍 Currently learning Python  
-🤖 Interested in AI & Machine Learning  
+🎓 BSc Information Technology Student  
+💻 Aspiring Software Developer | AI/ML Enthusiast  
+🚀 Building practical projects and learning through hands-on development.
 
 ## About Me
 
-I'm a BSc IT student interested in programming, Artificial Intelligence, and Machine Learning. I'm currently building my Python fundamentals and exploring the world of AI/ML.
+I'm an IT student passionate about software development, Artificial Intelligence, and building technology-driven solutions.
+
+I enjoy developing full-stack applications, exploring AI-powered features, solving problems, and continuously improving my technical skills.
+
+- 🔭 Working on real-world software projects.
+- 🌱 Currently strengthening my Python and AI/ML fundamentals.
+- 💡 Interested in Full-Stack Development and Generative AI.
+- 🎯 Focused on building practical projects and growing as a developer.
+
+## Featured Projects
+
+### 1. Fixora
+AI-powered local service booking platform.
+
+### 2. NyayVaani
+Voice-first multilingual legal assistant that helps users understand court documents in Hindi and Marathi.
+
+### 3. CareerConnect
+Full-stack job and internship portal connecting students with recruiters.
+
+## Technical Skills
+
+**Languages:** Python, JavaScript, Java, C, C++
+
+**Frontend:** React, HTML, CSS
+
+**Backend:** Node.js, Express.js, FastAPI
+
+**Databases:** MongoDB, PostgreSQL
+
+**Tools:** Git, GitHub, VS Code
 
 ## Currently Learning
 
 - Python
+- Artificial Intelligence and Machine Learning
+- Generative AI
+- Data Structures and Algorithms
 
-## Goals
+## Connect With Me
 
-- Build practical projects
-- Strengthen my programming skills
-- Explore AI, ML & Generative AI
-- Build a strong portfolio
+- LinkedIn: https://www.linkedin.com/in/ashna-usmani-32a5ba322/
+- GitHub: https://github.com/ashnausmani1011
 
-Thanks for visiting my profile! ✨
+✨ Always learning, building, and exploring new technologies.
